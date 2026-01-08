@@ -1,0 +1,11 @@
+C:\Users\inave\source\repos\Codice.Win\Codice.Core\bin\Debug\net8.0\Codice.Core.deps.json
+C:\Users\inave\source\repos\Codice.Win\Codice.Core\bin\Debug\net8.0\Codice.Core.dll
+C:\Users\inave\source\repos\Codice.Win\Codice.Core\bin\Debug\net8.0\Codice.Core.pdb
+C:\Users\inave\source\repos\Codice.Win\Codice.Core\obj\Debug\net8.0\Codice.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\inave\source\repos\Codice.Win\Codice.Core\obj\Debug\net8.0\Codice.Core.AssemblyInfoInputs.cache
+C:\Users\inave\source\repos\Codice.Win\Codice.Core\obj\Debug\net8.0\Codice.Core.AssemblyInfo.cs
+C:\Users\inave\source\repos\Codice.Win\Codice.Core\obj\Debug\net8.0\Codice.Core.csproj.CoreCompileInputs.cache
+C:\Users\inave\source\repos\Codice.Win\Codice.Core\obj\Debug\net8.0\Codice.Core.dll
+C:\Users\inave\source\repos\Codice.Win\Codice.Core\obj\Debug\net8.0\refint\Codice.Core.dll
+C:\Users\inave\source\repos\Codice.Win\Codice.Core\obj\Debug\net8.0\Codice.Core.pdb
+C:\Users\inave\source\repos\Codice.Win\Codice.Core\obj\Debug\net8.0\ref\Codice.Core.dll

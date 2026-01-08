@@ -1,0 +1,253 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\inave\\source\\repos\\Codice.Win\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{08A467B9-26A3-46B3-8C02-E18547E00F2F}|Codice.Win\\Codice.Win.csproj|c:\\users\\inave\\source\\repos\\codice.win\\codice.win\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08A467B9-26A3-46B3-8C02-E18547E00F2F}|Codice.Win\\Codice.Win.csproj|solutionrelative:codice.win\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08A467B9-26A3-46B3-8C02-E18547E00F2F}|Codice.Win\\Codice.Win.csproj|c:\\users\\inave\\source\\repos\\codice.win\\codice.win\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08A467B9-26A3-46B3-8C02-E18547E00F2F}|Codice.Win\\Codice.Win.csproj|solutionrelative:codice.win\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08A467B9-26A3-46B3-8C02-E18547E00F2F}|Codice.Win\\Codice.Win.csproj|c:\\users\\inave\\source\\repos\\codice.win\\codice.win\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08A467B9-26A3-46B3-8C02-E18547E00F2F}|Codice.Win\\Codice.Win.csproj|solutionrelative:codice.win\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4266B7D7-AD19-4EA7-BBAC-6D3E30425392}|Codice.Core\\Codice.Core.csproj|c:\\users\\inave\\source\\repos\\codice.win\\codice.core\\repositories\\inmemoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4266B7D7-AD19-4EA7-BBAC-6D3E30425392}|Codice.Core\\Codice.Core.csproj|solutionrelative:codice.core\\repositories\\inmemoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4266B7D7-AD19-4EA7-BBAC-6D3E30425392}|Codice.Core\\Codice.Core.csproj|c:\\users\\inave\\source\\repos\\codice.win\\codice.core\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4266B7D7-AD19-4EA7-BBAC-6D3E30425392}|Codice.Core\\Codice.Core.csproj|solutionrelative:codice.core\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4266B7D7-AD19-4EA7-BBAC-6D3E30425392}|Codice.Core\\Codice.Core.csproj|c:\\users\\inave\\source\\repos\\codice.win\\codice.core\\services\\notaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4266B7D7-AD19-4EA7-BBAC-6D3E30425392}|Codice.Core\\Codice.Core.csproj|solutionrelative:codice.core\\services\\notaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4266B7D7-AD19-4EA7-BBAC-6D3E30425392}|Codice.Core\\Codice.Core.csproj|c:\\users\\inave\\source\\repos\\codice.win\\codice.core\\domain\\calificacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4266B7D7-AD19-4EA7-BBAC-6D3E30425392}|Codice.Core\\Codice.Core.csproj|solutionrelative:codice.core\\domain\\calificacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4266B7D7-AD19-4EA7-BBAC-6D3E30425392}|Codice.Core\\Codice.Core.csproj|c:\\users\\inave\\source\\repos\\codice.win\\codice.core\\domain\\asistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4266B7D7-AD19-4EA7-BBAC-6D3E30425392}|Codice.Core\\Codice.Core.csproj|solutionrelative:codice.core\\domain\\asistencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4266B7D7-AD19-4EA7-BBAC-6D3E30425392}|Codice.Core\\Codice.Core.csproj|c:\\users\\inave\\source\\repos\\codice.win\\codice.core\\domain\\matricula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4266B7D7-AD19-4EA7-BBAC-6D3E30425392}|Codice.Core\\Codice.Core.csproj|solutionrelative:codice.core\\domain\\matricula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4266B7D7-AD19-4EA7-BBAC-6D3E30425392}|Codice.Core\\Codice.Core.csproj|c:\\users\\inave\\source\\repos\\codice.win\\codice.core\\domain\\asignatura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4266B7D7-AD19-4EA7-BBAC-6D3E30425392}|Codice.Core\\Codice.Core.csproj|solutionrelative:codice.core\\domain\\asignatura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4266B7D7-AD19-4EA7-BBAC-6D3E30425392}|Codice.Core\\Codice.Core.csproj|c:\\users\\inave\\source\\repos\\codice.win\\codice.core\\domain\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4266B7D7-AD19-4EA7-BBAC-6D3E30425392}|Codice.Core\\Codice.Core.csproj|solutionrelative:codice.core\\domain\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D81CA068-9E12-4788-9DFA-83067AFE510F}|Codice.Tests\\Codice.Tests.csproj|c:\\users\\inave\\source\\repos\\codice.win\\codice.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D81CA068-9E12-4788-9DFA-83067AFE510F}|Codice.Tests\\Codice.Tests.csproj|solutionrelative:codice.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08A467B9-26A3-46B3-8C02-E18547E00F2F}|Codice.Win\\Codice.Win.csproj|c:\\users\\inave\\source\\repos\\codice.win\\codice.win\\codice.win.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{08A467B9-26A3-46B3-8C02-E18547E00F2F}|Codice.Win\\Codice.Win.csproj|solutionrelative:codice.win\\codice.win.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4266B7D7-AD19-4EA7-BBAC-6D3E30425392}|Codice.Core\\Codice.Core.csproj|c:\\users\\inave\\source\\repos\\codice.win\\codice.core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4266B7D7-AD19-4EA7-BBAC-6D3E30425392}|Codice.Core\\Codice.Core.csproj|solutionrelative:codice.core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\inave\\source\\repos\\Codice.Win\\Codice.Win\\MainForm.cs",
+              "RelativeDocumentMoniker": "Codice.Win\\MainForm.cs",
+              "ToolTip": "C:\\Users\\inave\\source\\repos\\Codice.Win\\Codice.Win\\MainForm.cs",
+              "RelativeToolTip": "Codice.Win\\MainForm.cs",
+              "ViewState": "AgIAANcCAAAAAAAAAAAcwBgDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T06:41:57.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\inave\\source\\repos\\Codice.Win\\Codice.Win\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "Codice.Win\\MainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\inave\\source\\repos\\Codice.Win\\Codice.Win\\MainForm.Designer.cs",
+              "RelativeToolTip": "Codice.Win\\MainForm.Designer.cs",
+              "ViewState": "AgIAAPQBAAAAAAAAAAAAwC0CAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T06:44:59.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\inave\\source\\repos\\Codice.Win\\Codice.Win\\Program.cs",
+              "RelativeDocumentMoniker": "Codice.Win\\Program.cs",
+              "ToolTip": "C:\\Users\\inave\\source\\repos\\Codice.Win\\Codice.Win\\Program.cs",
+              "RelativeToolTip": "Codice.Win\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T05:58:20.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InMemoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\inave\\source\\repos\\Codice.Win\\Codice.Core\\Repositories\\InMemoryRepository.cs",
+              "RelativeDocumentMoniker": "Codice.Core\\Repositories\\InMemoryRepository.cs",
+              "ToolTip": "C:\\Users\\inave\\source\\repos\\Codice.Win\\Codice.Core\\Repositories\\InMemoryRepository.cs",
+              "RelativeToolTip": "Codice.Core\\Repositories\\InMemoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T05:57:56.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\inave\\source\\repos\\Codice.Win\\Codice.Core\\Repositories\\IRepository.cs",
+              "RelativeDocumentMoniker": "Codice.Core\\Repositories\\IRepository.cs",
+              "ToolTip": "C:\\Users\\inave\\source\\repos\\Codice.Win\\Codice.Core\\Repositories\\IRepository.cs",
+              "RelativeToolTip": "Codice.Core\\Repositories\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T05:57:37.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NotaService.cs",
+              "DocumentMoniker": "C:\\Users\\inave\\source\\repos\\Codice.Win\\Codice.Core\\Services\\NotaService.cs",
+              "RelativeDocumentMoniker": "Codice.Core\\Services\\NotaService.cs",
+              "ToolTip": "C:\\Users\\inave\\source\\repos\\Codice.Win\\Codice.Core\\Services\\NotaService.cs",
+              "RelativeToolTip": "Codice.Core\\Services\\NotaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T05:57:18.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Calificacion.cs",
+              "DocumentMoniker": "C:\\Users\\inave\\source\\repos\\Codice.Win\\Codice.Core\\Domain\\Calificacion.cs",
+              "RelativeDocumentMoniker": "Codice.Core\\Domain\\Calificacion.cs",
+              "ToolTip": "C:\\Users\\inave\\source\\repos\\Codice.Win\\Codice.Core\\Domain\\Calificacion.cs",
+              "RelativeToolTip": "Codice.Core\\Domain\\Calificacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T05:55:32.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Asistencia.cs",
+              "DocumentMoniker": "C:\\Users\\inave\\source\\repos\\Codice.Win\\Codice.Core\\Domain\\Asistencia.cs",
+              "RelativeDocumentMoniker": "Codice.Core\\Domain\\Asistencia.cs",
+              "ToolTip": "C:\\Users\\inave\\source\\repos\\Codice.Win\\Codice.Core\\Domain\\Asistencia.cs",
+              "RelativeToolTip": "Codice.Core\\Domain\\Asistencia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T05:55:11.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Matricula.cs",
+              "DocumentMoniker": "C:\\Users\\inave\\source\\repos\\Codice.Win\\Codice.Core\\Domain\\Matricula.cs",
+              "RelativeDocumentMoniker": "Codice.Core\\Domain\\Matricula.cs",
+              "ToolTip": "C:\\Users\\inave\\source\\repos\\Codice.Win\\Codice.Core\\Domain\\Matricula.cs",
+              "RelativeToolTip": "Codice.Core\\Domain\\Matricula.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T05:54:36.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Asignatura.cs",
+              "DocumentMoniker": "C:\\Users\\inave\\source\\repos\\Codice.Win\\Codice.Core\\Domain\\Asignatura.cs",
+              "RelativeDocumentMoniker": "Codice.Core\\Domain\\Asignatura.cs",
+              "ToolTip": "C:\\Users\\inave\\source\\repos\\Codice.Win\\Codice.Core\\Domain\\Asignatura.cs",
+              "RelativeToolTip": "Codice.Core\\Domain\\Asignatura.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T05:54:14.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Estudiante.cs",
+              "DocumentMoniker": "C:\\Users\\inave\\source\\repos\\Codice.Win\\Codice.Core\\Domain\\Estudiante.cs",
+              "RelativeDocumentMoniker": "Codice.Core\\Domain\\Estudiante.cs",
+              "ToolTip": "C:\\Users\\inave\\source\\repos\\Codice.Win\\Codice.Core\\Domain\\Estudiante.cs",
+              "RelativeToolTip": "Codice.Core\\Domain\\Estudiante.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T05:53:17.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Codice.Win.csproj",
+              "DocumentMoniker": "C:\\Users\\inave\\source\\repos\\Codice.Win\\Codice.Win\\Codice.Win.csproj",
+              "RelativeDocumentMoniker": "Codice.Win\\Codice.Win.csproj",
+              "ToolTip": "C:\\Users\\inave\\source\\repos\\Codice.Win\\Codice.Win\\Codice.Win.csproj",
+              "RelativeToolTip": "Codice.Win\\Codice.Win.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-20T05:45:34.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\inave\\source\\repos\\Codice.Win\\Codice.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "Codice.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\inave\\source\\repos\\Codice.Win\\Codice.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "Codice.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T05:43:44.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\inave\\source\\repos\\Codice.Win\\Codice.Core\\Class1.cs",
+              "RelativeDocumentMoniker": "Codice.Core\\Class1.cs",
+              "ToolTip": "C:\\Users\\inave\\source\\repos\\Codice.Win\\Codice.Core\\Class1.cs",
+              "RelativeToolTip": "Codice.Core\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T05:42:51.578Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

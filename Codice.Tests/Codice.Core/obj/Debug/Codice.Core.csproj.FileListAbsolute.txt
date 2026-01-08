@@ -1,0 +1,6 @@
+C:\Users\inave\source\repos\Codice.Tests\Codice.Core\bin\Debug\Codice.Core.dll
+C:\Users\inave\source\repos\Codice.Tests\Codice.Core\bin\Debug\Codice.Core.pdb
+C:\Users\inave\source\repos\Codice.Tests\Codice.Core\obj\Debug\Codice.Core.csproj.AssemblyReference.cache
+C:\Users\inave\source\repos\Codice.Tests\Codice.Core\obj\Debug\Codice.Core.csproj.CoreCompileInputs.cache
+C:\Users\inave\source\repos\Codice.Tests\Codice.Core\obj\Debug\Codice.Core.dll
+C:\Users\inave\source\repos\Codice.Tests\Codice.Core\obj\Debug\Codice.Core.pdb
